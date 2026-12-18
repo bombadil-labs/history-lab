@@ -1,0 +1,56 @@
+{
+  "schema": "history-reader-roster-v1",
+  "observed_at_utc": "2026-12-18T22:25:16.205Z",
+  "status": "staged-paused",
+  "admission": "closed",
+  "coordinator": "T3 History director",
+  "timezone": "America/New_York",
+  "interval_hours": 1,
+  "thread_mode": "new_chat",
+  "context_evidence": "Common setup conversation. No observed executions or established independence.",
+  "required_effort": "Instant",
+  "preferred_model": "GPT-6.2 Sol",
+  "verified_saved_effort": null,
+  "verified_execution_model": null,
+  "authority": "Director-only registration and curation. No review, writes, release or scheduling rights arise from this record.",
+  "workers": [
+    {
+      "id": "H1",
+      "automation_id": "Automation_8e4984fa721081918944507c1061e036",
+      "minute": 3,
+      "enabled": false,
+      "role": "archival discovery",
+      "initial_questions": [
+        "J01",
+        "W01"
+      ],
+      "initial_subjects": [
+        "James Joyce",
+        "Virginia Woolf"
+      ],
+      "evidence_lane": "evidence/H1.md",
+      "execution_receipt": null,
+      "admitted": false,
+      "eligible_to_approve_synthesis": false
+    },
+    {
+      "id": "H2",
+      "automation_id": "Automation_d43d0f3f7ab88191849e00036415a992",
+      "minute": 33,
+      "enabled": false,
+      "role": "archival discovery",
+      "initial_questions": [
+        "C01",
+        "B02"
+      ],
+      "initial_subjects": [
+        "Carl Jung",
+        "William Blake"
+      ],
+      "evidence_lane": "evidence/H2.md",
+      "execution_receipt": null,
+      "admitted": false,
+      "eligible_to_approve_synthesis": false
+    }
+  ]
+}
