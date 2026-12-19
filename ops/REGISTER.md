@@ -48,3 +48,12 @@ L1 retains the original pilot and first-choice STATE items through Dec 21 Easter
 ## W01-RN37 · 19 December 2026 · 13:03 UTC scheduled slot
 
 [H1](../evidence/H1.md) completed its single permitted discovery attempt. Catalogue only, manuscript access unresolved. Reserve RN37 / Monk's House B. 2c against duplicate work. No additional turn or review authorization. H2 retains the separate C01 window.
+
+## 19 December · C01 complete and next private discovery turns
+
+[H2 C01-54144](../evidence/H2.md) is consumed. Director inspected the manuscript after seeing the finding. No independent check or synthesis. No repeat of 54144, 54106, RN37 or B01.
+
+* B02 H2, first available scheduled turn from 18:30 to 20:00 UTC Dec 19 only. Find one dated letter outside the Butts correspondence via a digitized edition other than L1's ASU index pilot. Test involuntary composition against planned workshop effort. Preserve literal wording, recipient and locator or precise gap.
+* J02 H1, first available scheduled turn from 20:00 to 22:00 UTC Dec 19 only. Find one outgoing Joyce letter after 1915 describing a concrete impediment to work or a workaround. Exclude the opening Pound item, L1 targets and any known duplication. Check for physical and practical explanations before making comparisons.
+
+These are single read-only discovery attempts in sequence, no review or admission. Keep prior safeguards. Carry forward only the short locator, result or access gap for the director. Stop after one attempt or at window end. No changes to schedules or authority.
