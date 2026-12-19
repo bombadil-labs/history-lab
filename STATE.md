@@ -8,3 +8,5 @@ Open discovery. These are search questions, with no assumed biographical answers
 * **B02 · William Blake** — [Erdman letters](https://blake.lib.asu.edu/html/lettercontents.html). Look outside the Butts exchange for accounts of engraving at will, sustained effort, interruptions and involuntary composition. Distinguish workshop scheduling from visionary language.
 
 Next round seeks early experiences, later adaptation and matching counterexamples. Log unavailable years and selection bias before any developmental inference.
+
+[Current turn order and reservations](ops/REGISTER.md) take priority over unassigned searches.

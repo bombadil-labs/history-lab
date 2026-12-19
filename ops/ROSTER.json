@@ -1,0 +1,73 @@
+{
+  "schema": "history-reader-roster-v1",
+  "observed_at_utc": "2026-12-19T13:00:00Z",
+  "status": "active-read-only",
+  "admission": "closed",
+  "coordinator": "T3 History director",
+  "timezone": "America/New_York",
+  "interval_hours": 1,
+  "thread_mode": "existing_chat",
+  "context_evidence": "Distinct saved conversations and matching scheduled result destinations. Review eligibility and independence require separate director checks.",
+  "required_effort": "Instant",
+  "preferred_model": "GPT-6.2 Sol",
+  "verified_saved_effort": null,
+  "verified_execution_model": null,
+  "authority": "Director-only registration and curation. No review, writes, release or scheduling rights arise from this record.",
+  "workers": [
+    {
+      "id": "H1",
+      "minute": 3,
+      "enabled": true,
+      "role": "archival discovery",
+      "initial_questions": [
+        "J01",
+        "W01"
+      ],
+      "initial_subjects": [
+        "James Joyce",
+        "Virginia Woolf"
+      ],
+      "evidence_lane": "evidence/H1.md",
+      "execution_receipt": {
+        "scheduled_for_utc": "2026-12-19T03:42:00Z",
+        "started_at_utc": "2026-12-19T03:41:48.540819Z",
+        "completed_at_utc": "2026-12-19T03:42:36.673374Z",
+        "status": "completed",
+        "matched_private_result": true,
+        "result_class": "Trusted files matched. J01 ownership unresolved."
+      },
+      "admitted": false,
+      "eligible_to_approve_synthesis": false
+    },
+    {
+      "id": "H2",
+      "minute": 33,
+      "enabled": true,
+      "role": "archival discovery",
+      "initial_questions": [
+        "C01",
+        "B02"
+      ],
+      "initial_subjects": [
+        "Carl Jung",
+        "William Blake"
+      ],
+      "evidence_lane": "evidence/H2.md",
+      "execution_receipt": {
+        "scheduled_for_utc": "2026-12-19T03:43:00Z",
+        "started_at_utc": "2026-12-19T03:47:54.277602Z",
+        "completed_at_utc": "2026-12-19T03:48:32.152709Z",
+        "status": "completed",
+        "matched_private_result": true,
+        "result_class": "Trusted files matched. C01 turn unresolved."
+      },
+      "admitted": false,
+      "eligible_to_approve_synthesis": false
+    }
+  ],
+  "chat_picker_after_runs": "GPT-6.2 Sol \u00b7 Instant",
+  "task_override": "No task model or reasoning override exposed. Chat selection verified separately.",
+  "verified_execution_effort": null,
+  "allowance_attribution": "unknown",
+  "operational_acceptance": "Scheduled file checks verified. Source work unverified. No transfer."
+}
