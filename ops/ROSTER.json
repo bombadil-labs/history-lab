@@ -1,13 +1,13 @@
 {
   "schema": "history-reader-roster-v1",
-  "observed_at_utc": "2026-12-18T22:25:16.205Z",
-  "status": "staged-paused",
+  "observed_at_utc": "2026-12-19T03:49:09.126Z",
+  "status": "active-read-only",
   "admission": "closed",
   "coordinator": "T3 History director",
   "timezone": "America/New_York",
   "interval_hours": 1,
-  "thread_mode": "new_chat",
-  "context_evidence": "Common setup conversation. No observed executions or established independence.",
+  "thread_mode": "existing_chat",
+  "context_evidence": "Distinct saved conversations and matching scheduled result destinations. Review eligibility and independence require separate director checks.",
   "required_effort": "Instant",
   "preferred_model": "GPT-6.2 Sol",
   "verified_saved_effort": null,
@@ -16,9 +16,9 @@
   "workers": [
     {
       "id": "H1",
-      "automation_id": "Automation_8e4984fa721081918944507c1061e036",
+      "automation_id": "Automation_dad22566222081918fa8e0acacec110e",
       "minute": 3,
-      "enabled": false,
+      "enabled": true,
       "role": "archival discovery",
       "initial_questions": [
         "J01",
@@ -29,15 +29,23 @@
         "Virginia Woolf"
       ],
       "evidence_lane": "evidence/H1.md",
-      "execution_receipt": null,
+      "execution_receipt": {
+        "scheduled_for_utc": "2026-12-19T03:42:00Z",
+        "started_at_utc": "2026-12-19T03:41:48.540819Z",
+        "completed_at_utc": "2026-12-19T03:42:36.673374Z",
+        "status": "completed",
+        "matched_private_result": true,
+        "result_class": "Trusted files matched. J01 ownership unresolved."
+      },
       "admitted": false,
-      "eligible_to_approve_synthesis": false
+      "eligible_to_approve_synthesis": false,
+      "paused_predecessor_id": "Automation_8e4984fa721081918944507c1061e036"
     },
     {
       "id": "H2",
-      "automation_id": "Automation_d43d0f3f7ab88191849e00036415a992",
+      "automation_id": "Automation_220c3de595b8819194ac8e7e8dd7ea46",
       "minute": 33,
-      "enabled": false,
+      "enabled": true,
       "role": "archival discovery",
       "initial_questions": [
         "C01",
@@ -48,9 +56,22 @@
         "William Blake"
       ],
       "evidence_lane": "evidence/H2.md",
-      "execution_receipt": null,
+      "execution_receipt": {
+        "scheduled_for_utc": "2026-12-19T03:43:00Z",
+        "started_at_utc": "2026-12-19T03:47:54.277602Z",
+        "completed_at_utc": "2026-12-19T03:48:32.152709Z",
+        "status": "completed",
+        "matched_private_result": true,
+        "result_class": "Trusted files matched. C01 turn unresolved."
+      },
       "admitted": false,
-      "eligible_to_approve_synthesis": false
+      "eligible_to_approve_synthesis": false,
+      "paused_predecessor_id": "Automation_d43d0f3f7ab88191849e00036415a992"
     }
-  ]
+  ],
+  "chat_picker_after_runs": "GPT-6.2 Sol · Instant",
+  "task_override": "No task model or reasoning override exposed. Chat selection verified separately.",
+  "verified_execution_effort": null,
+  "allowance_attribution": "unknown",
+  "operational_acceptance": "pending director evaluation"
 }

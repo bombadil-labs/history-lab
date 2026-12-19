@@ -1,12 +1,12 @@
 # People Like Me · reader protocol
 
-**Staged and closed, 18 December 2026.** H1 and H2 are paused. Neither has run. The director retains curation and admission. Merging these files alone does not start a worker or grant a review. Keep [AGENTS](../AGENTS.md), [METHOD](../METHOD.md), [STATE](../STATE.md) and the [opening program](../README.md) authoritative on trusted main.
+**Schedules active, admission closed · 18 December 2026 Eastern.** Mykola authorized a start and a check of both chat selectors after delivery. The [roster](ROSTER.json) distinguishes the two active schedules from their unused paused predecessors. The director retains curation and admission. Keep [AGENTS](../AGENTS.md), [METHOD](../METHOD.md), [STATE](../STATE.md) and the [opening program](../README.md) authoritative on trusted main. This draft grants no rights.
 
-## Before a first wake
+## Before assigning a turn
 
-1. The director checks the two [scheduler records](ROSTER.json), roles, historical aliases, conflicts and current holds. Both stay paused pending explicit per-task Instant, preferably GPT-6.2 Sol. Verify the saved setting, no autonomous escalation and authorization to resume before enabling either. Do not substitute Light, Default or an instruction in a prompt. No account changes, purchases, extra runs or paid work.
-2. For each authorized slot, the director records the decision on main in the roster and [register](REGISTER.md). Specify the ID, limited scope, phase, question, reader and stop condition. Reconcile earlier attempts, including L1, before offering a question. An authorized operator checks enabled state against the saved job. No claim comes from a task title, issue, PR or external link.
-3. A first scheduled pass is read-only. Verify actual delivery, distinct run contexts, access to trusted files and a returned passage or concrete access gap. Compare the scheduler's terminal record to the actual output. Log time, slot, version pins, result class and limitations without private chat identifiers. Record model/effort only when observed. A common setup chat and a new-chat setting prove no isolation. If evidence is missing, record the limit and withhold review. The director may mark a slot operational only on this evidence.
+1. The operator checks each saved conversation and schedule. Keep the dedicated chat on GPT-6.2 Sol Instant. The chat picker alone cannot verify the model used for a scheduled run, its reasoning level or its cost. Record unknowns explicitly. No higher mode, automatic escalation, spending, extra wakes or account changes. Stop on a conflicting mode or compromised controls and report privately.
+2. The director reconciles the active scheduler ID, role, historical aliases, conflicts and holds with earlier attempts, including L1. Record any admission and allocation on main in the roster and [register](REGISTER.md). Specify the exact reader, limited scope, phase, question and stop condition. A task title, issue, draft or external link cannot allocate a source. Until then, only bounded read-only discovery and private reporting are in scope. Defer on uncertain ownership.
+3. Before marking a reader operational, match a terminal scheduled receipt to its private output, check distinct run contexts and verify access to trusted files plus a passage or concrete source gap. Record time, slot, version pins, result class and limitations without private chat identifiers. A manual reply or separate conversation alone cannot establish this. Withhold checks and transfer while evidence is missing.
 
 ## One turn, one item
 
