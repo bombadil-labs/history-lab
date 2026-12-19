@@ -10,7 +10,7 @@
 
 ## One turn, one item
 
-Follow J01 → W01 → C01 → B02 in STATE, skipping logged attempts until all have had a turn. H1 starts with Joyce and Woolf, H2 with Jung and Blake. Take only the next assigned turn. After the opening cycle exchange pairs for a fresh challenge or a source from a different period. Recheck exposure before any review. If a previous attempt is unresolved, report the missing record once and defer. Keep one substantive checkpoint per wake. Avoid manufacturing results while waiting.
+The opening sequence was J01 → W01 → C01 → B02. Follow the latest director rotation in REGISTER.md and the freshly pinned Dispatch workers.json. H1 starts with Joyce and Woolf, H2 with Jung and Blake. A standing assignment permits one item per eligible wake. After the opening cycle exchange pairs for a fresh challenge or a source from a different period. Recheck exposure before any review. If a previous attempt is unresolved, report the missing record once and defer. Keep one substantive checkpoint per wake. Avoid manufacturing results while waiting.
 
 The director is the sole writer of the register and the separate [H1](../evidence/H1.md) and [H2](../evidence/H2.md) evidence lanes. Workers return private run reports only. Authorized handoff supplies a minimal public-safe evidence abstract for director inspection. Never copy private reports, prompts, inbox entries or unrelated details to GitHub. The director pins the source and records the actual reader separately from the person importing it. A delegated search, a catalogue hit, an accessed document and an independently checked passage have different status.
 

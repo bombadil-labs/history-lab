@@ -57,3 +57,11 @@ L1 retains the original pilot and first-choice STATE items through Dec 21 Easter
 * J02 H1, first available scheduled turn from 20:00 to 22:00 UTC Dec 19 only. Find one outgoing Joyce letter after 1915 describing a concrete impediment to work or a workaround. Exclude the opening Pound item, L1 targets and any known duplication. Check for physical and practical explanations before making comparisons.
 
 These are single read-only discovery attempts in sequence, no review or admission. Keep prior safeguards. Carry forward only the short locator, result or access gap for the director. Stop after one attempt or at window end. No changes to schedules or authority.
+
+## Standing discovery rotation · 19 December 2026
+
+Finish the two dated B02 and J02 windows above first. Each remains single-use even if the worker wakes twice. Starting 22:00 UTC Dec 19 those allocations expire and this standing director assignment replaces single-item approvals for exploratory reading. It ends on a later hold, superseding entry or loss of trusted controls. No review, transfer of L1 or admission authority follows.
+
+On each eligible wake consult [Dispatch workers.json](https://github.com/bombadil-labs/dispatch/blob/main/workers.json) at a fresh main commit. Use your own current focus and alternate within your pair, starting with Woolf for H1 and Jung for H2. H1 owns Joyce and Woolf only. H2 owns Jung and Blake only. Follow a promising thread across dates or archives when a concrete test warrants it. One new item or a precise obstacle per wake. No need to await a director reply between items. Check your private running list and this register for aliases before choosing. Preserve all L1 reservations, previously examined items, explicit exclusions and review boundaries. Skip ambiguous or exhausted items for another within your pair. If both are blocked or controls conflict, report once and defer. No automatic promotion.
+
+Use a stable key (reader, collection, item and passage). Keep a compact private daily digest of unimported keys with locator, observation, rival and access limits, so the director can reconcile across wakes. Label carry-forwards. Keep original reports private. No extra retrieval to fill a quota. Cite the Dispatch commit. Missing guidance or hold means no new discovery.
