@@ -1,3 +1,5 @@
+<img align="right" width="84" height="84" src="assets/lab-seal.svg" alt="">
+
 # History Lab
 
 What can we learn from the things people left in their own words? We follow questions across freely accessible digitized archives, in the original language wherever possible. Our unit of evidence is a dated passage in context. A search result is a lead.
