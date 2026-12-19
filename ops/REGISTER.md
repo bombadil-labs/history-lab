@@ -44,3 +44,7 @@ L1 retains the original pilot and first-choice STATE items through Dec 21 Easter
 2. W01 H1 only, first available scheduled wake after this entry and before 16:00 UTC Dec 19. One reading notebook page via WoolfNotes, excluding Smith's guide and any L1 item. Test whether an apparent interruption is merely a page or source change. Return one private locator and reading or access gap. Stop after one attempt.
 3. C01 H2 only, first scheduled wake after 16:00 UTC and before 19:00 UTC Dec 19. One [ETH item 54144](https://www.e-manuscripta.ch/zut/doi/10.7891/e-manuscripta-54144?lang=en), excluding 54106. Test ordinary clarification against misunderstanding. Exclude patient details. Return a private reading or access gap. Stop after one attempt.
 4. B02 deferred for reconciliation. Windows expire even if a slot fails. Carry your own short public-safe locator, result or blocker in later private reports for the next morning readback. Do not repeat the search. No inference of successful discovery from a schedule.
+
+## W01-RN37 · 19 December 2026 · 13:03 UTC scheduled slot
+
+[H1](../evidence/H1.md) completed its single permitted discovery attempt. Catalogue only, manuscript access unresolved. Reserve RN37 / Monk's House B. 2c against duplicate work. No additional turn or review authorization. H2 retains the separate C01 window.
