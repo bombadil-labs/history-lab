@@ -10,3 +10,7 @@ Open discovery. These are search questions, with no assumed biographical answers
 Next round seeks early experiences, later adaptation and matching counterexamples. Log unavailable years and selection bias before any developmental inference.
 
 [Current turn order and reservations](ops/REGISTER.md) take priority over unassigned searches.
+
+## Intellectual history
+
+[JP01](studies/JP01.md) is a separate four-check pilot within existing H2 turns. Follow [the register](ops/REGISTER.md). No findings admitted yet.

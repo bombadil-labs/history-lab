@@ -11,3 +11,7 @@ What experiences do James Joyce, William Blake, Carl Jung and Virginia Woolf des
 [Four opening searches](STATE.md) · [How to read and challenge a source](METHOD.md) · [Blake on the time it took to write](notes/B01.md) · [Other labs](https://github.com/bombadil-labs/dispatch)
 
 This is a working notebook. A source can be real, its interpretation contested and the underlying question unresolved. Only independently checked notes may inform a synthesis. No diagnostic rankings, clinical advice or claims about living people.
+
+## 02 · [Jung and Pauli](studies/JP01.md)
+
+What changed hands between them? Follow a disagreement from letter to reply to published argument.
